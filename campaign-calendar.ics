@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BCA//Compliance Awareness Campaign//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BCA Compliance Awareness Campaign 2027
+X-WR-CALDESC:Proposed planning dates for independent BCA educational outreach. Not scheduled advertising.
+BEGIN:VEVENT
+UID:bca-campaign-20270105@bankcard-compliance-authority
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:BCA campaign kickoff
+DESCRIPTION:Introduce the independent readiness mission and April 1 event. Confirm claims and partner approvals before publishing.
+END:VEVENT
+BEGIN:VEVENT
+UID:bca-campaign-20270119@bankcard-compliance-authority
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Payment data basics
+DESCRIPTION:Share educational guidance on data minimization and safe handling. Do not solicit payment credentials.
+END:VEVENT
+BEGIN:VEVENT
+UID:bca-campaign-20270202@bankcard-compliance-authority
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Fraud awareness
+DESCRIPTION:Share general fraud awareness and escalation practices. Do not promise fraud prevention.
+END:VEVENT
+BEGIN:VEVENT
+UID:bca-campaign-20270216@bankcard-compliance-authority
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:People and process
+DESCRIPTION:Discuss staff training, access, and periodic review routines.
+END:VEVENT
+BEGIN:VEVENT
+UID:bca-campaign-20270302@bankcard-compliance-authority
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Readiness checklist
+DESCRIPTION:Publish a non-certifying self-review checklist with clear limits.
+END:VEVENT
+BEGIN:VEVENT
+UID:bca-campaign-20270316@bankcard-compliance-authority
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Partner conversations
+DESCRIPTION:Encourage clear questions for payment processors, acquirers, and qualified advisors.
+END:VEVENT
+BEGIN:VEVENT
+UID:bca-campaign-20270330@bankcard-compliance-authority
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Final event invitation
+DESCRIPTION:Share the April 1 agenda and practical educational resources.
+END:VEVENT
+BEGIN:VEVENT
+UID:bca-awareness-day-20270401@bankcard-compliance-authority
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Compliance Awareness Day — proposed BCA program
+DESCRIPTION:Proposed first annual BCA education program. Confirm venue, speakers, accessibility, and partner approvals before announcing.
+END:VEVENT
+END:VCALENDAR
